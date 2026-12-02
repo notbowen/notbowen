@@ -9,7 +9,7 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C416%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-220%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-221%20hrs%2029%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -18,21 +18,21 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                987 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-🌆 Daytime                2567 commits        ██████████░░░░░░░░░░░░░░░   38.79 % 
-🌃 Evening                2604 commits        ██████████░░░░░░░░░░░░░░░   39.35 % 
-🌙 Night                  459 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
+🌞 Morning                987 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+🌆 Daytime                2571 commits        ██████████░░░░░░░░░░░░░░░   38.83 % 
+🌃 Evening                2604 commits        ██████████░░░░░░░░░░░░░░░   39.33 % 
+🌙 Night                  459 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   1098 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
-Tuesday                  981 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-Wednesday                933 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
+Monday                   1098 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+Tuesday                  981 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
+Wednesday                937 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
 Thursday                 1020 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
-Friday                   614 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
-Saturday                 891 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Sunday                   1080 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
+Friday                   614 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
+Saturday                 891 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+Sunday                   1080 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.31 % 
 ```
 
 
@@ -42,19 +42,19 @@ Sunday                   1080 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    3 hrs 27 mins       █████████████████████████   100.00 % 
+Other                    3 hrs 35 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Lapiz                    3 hrs 27 mins       █████████████████████████   100.00 % 
+Lapiz                    3 hrs 35 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-icaic-resolver           1 hr 43 mins        ████████████░░░░░░░░░░░░░   49.70 % 
-lapiz                    1 hr 38 mins        ████████████░░░░░░░░░░░░░   47.56 % 
-devdocs                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
+icaic-resolver           1 hr 48 mins        █████████████░░░░░░░░░░░░   50.51 % 
+lapiz                    1 hr 40 mins        ████████████░░░░░░░░░░░░░   46.84 % 
+devdocs                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
 
 💻 Operating System: 
-Unknown OS               2 hrs 9 mins        ████████████████░░░░░░░░░   62.45 % 
-Mac                      1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   37.55 % 
+Unknown OS               2 hrs 17 mins       ████████████████░░░░░░░░░   63.73 % 
+Mac                      1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   36.27 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -67,7 +67,7 @@ No AI Coding Activity Tracked This Week
 
 ```text
 Python                   69 repos            █████████░░░░░░░░░░░░░░░░   37.70 % 
-HTML                     15 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+HTML                     16 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
 TypeScript               15 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
 JavaScript               9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
 Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
