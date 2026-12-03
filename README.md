@@ -9,7 +9,7 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C416%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-221%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-221%20hrs%2035%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -42,19 +42,18 @@ Sunday                   1080 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    3 hrs 35 mins       █████████████████████████   100.00 % 
+Other                    3 hrs 41 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Lapiz                    3 hrs 35 mins       █████████████████████████   100.00 % 
+Lapiz                    3 hrs 41 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-icaic-resolver           1 hr 48 mins        █████████████░░░░░░░░░░░░   50.51 % 
-lapiz                    1 hr 40 mins        ████████████░░░░░░░░░░░░░   46.84 % 
-devdocs                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+icaic-resolver           1 hr 54 mins        █████████████░░░░░░░░░░░░   51.77 % 
+lapiz                    1 hr 46 mins        ████████████░░░░░░░░░░░░░   48.23 % 
 
 💻 Operating System: 
-Unknown OS               2 hrs 17 mins       ████████████████░░░░░░░░░   63.73 % 
-Mac                      1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   36.27 % 
+Unknown OS               2 hrs 23 mins       ████████████████░░░░░░░░░   64.80 % 
+Mac                      1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   35.20 % 
 ```
 
 🤖 **AI Coding This Week** 
