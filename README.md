@@ -9,7 +9,7 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C416%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-221%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-221%20hrs%2046%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -42,18 +42,18 @@ Sunday                   1080 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    3 hrs 41 mins       █████████████████████████   100.00 % 
+Other                    3 hrs 20 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Lapiz                    3 hrs 41 mins       █████████████████████████   100.00 % 
+Lapiz                    3 hrs 20 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-icaic-resolver           1 hr 54 mins        █████████████░░░░░░░░░░░░   51.77 % 
-lapiz                    1 hr 46 mins        ████████████░░░░░░░░░░░░░   48.23 % 
+lapiz                    1 hr 46 mins        █████████████░░░░░░░░░░░░   53.01 % 
+icaic-resolver           1 hr 34 mins        ████████████░░░░░░░░░░░░░   46.99 % 
 
 💻 Operating System: 
-Unknown OS               2 hrs 23 mins       ████████████████░░░░░░░░░   64.80 % 
-Mac                      1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   35.20 % 
+Unknown OS               2 hrs 2 mins        ███████████████░░░░░░░░░░   61.12 % 
+Mac                      1 hr 18 mins        ██████████░░░░░░░░░░░░░░░   38.88 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -65,10 +65,10 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   69 repos            █████████░░░░░░░░░░░░░░░░   37.70 % 
-HTML                     16 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
-TypeScript               15 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
-JavaScript               9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+Python                   70 repos            ██████████░░░░░░░░░░░░░░░   38.04 % 
+HTML                     16 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+TypeScript               15 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+JavaScript               9 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
 Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
 ```
 
