@@ -42,26 +42,26 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    12 hrs 33 mins      ██████████████████░░░░░░░   72.11 % 
-Lean4                    2 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.45 % 
-Markdown                 1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
-Python                   25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
-CSV                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+Other                    12 hrs 25 mins      ██████████████████░░░░░░░   71.88 % 
+Lean4                    2 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
+Markdown                 1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
+Python                   25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+CSV                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
 
 🔥 Editors: 
-Lapiz                    12 hrs 41 mins      ██████████████████░░░░░░░   72.88 % 
-Neovim                   4 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   27.12 % 
+Lapiz                    12 hrs 33 mins      ██████████████████░░░░░░░   72.66 % 
+Neovim                   4 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   27.34 % 
 
 🐱‍💻 Projects: 
-resolver                 9 hrs 18 mins       █████████████░░░░░░░░░░░░   53.42 % 
-Unknown Project          3 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
-minsky                   2 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
-AoC                      1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-contest-support          29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+resolver                 9 hrs 18 mins       █████████████░░░░░░░░░░░░   53.86 % 
+Unknown Project          3 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
+minsky                   2 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+AoC                      1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
+contest-support          29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 
 💻 Operating System: 
-Mac                      17 hrs 1 min        ████████████████████████░   97.71 % 
-Unknown OS               23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Mac                      16 hrs 52 mins      ████████████████████████░   97.69 % 
+Unknown OS               23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
 ```
 
 🤖 **AI Coding This Week** 
