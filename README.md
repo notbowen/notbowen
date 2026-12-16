@@ -19,16 +19,16 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 
 ```text
 🌞 Morning                1058 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-🌆 Daytime                2651 commits        █████████░░░░░░░░░░░░░░░░   37.42 % 
-🌃 Evening                2860 commits        ██████████░░░░░░░░░░░░░░░   40.37 % 
+🌆 Daytime                2651 commits        █████████░░░░░░░░░░░░░░░░   37.41 % 
+🌃 Evening                2861 commits        ██████████░░░░░░░░░░░░░░░   40.38 % 
 🌙 Night                  516 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1112 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
+Monday                   1112 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
 Tuesday                  1034 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-Wednesday                941 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
+Wednesday                942 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
 Thursday                 1107 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
 Friday                   667 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
 Saturday                 955 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
@@ -42,35 +42,36 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    9 hrs 13 mins       ████████████████░░░░░░░░░   62.79 % 
-Markdown                 1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-Lean4                    1 hr 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.31 % 
-YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
-Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+Other                    8 hrs 36 mins       ██████████████████░░░░░░░   70.00 % 
+Lean4                    1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+make                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 
 🔥 Editors: 
-Lapiz                    9 hrs 3 mins        ███████████████░░░░░░░░░░   61.67 % 
-Neovim                   4 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   29.36 % 
-Zed                      1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Lapiz                    8 hrs 27 mins       █████████████████░░░░░░░░   68.67 % 
+Neovim                   2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
+Zed                      1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
+Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🐱‍💻 Projects: 
-resolver                 8 hrs 40 mins       ███████████████░░░░░░░░░░   59.13 % 
-Unknown Project          2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
-AoC                      1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
-Functor                  1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
-nix                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+resolver                 7 hrs 55 mins       ████████████████░░░░░░░░░   64.33 % 
+AoC                      1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+Functor                  1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+Unknown Project          54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
+nix                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 
 💻 Operating System: 
-Mac                      14 hrs 40 mins      █████████████████████████   100.00 % 
+Mac                      12 hrs 8 mins       █████████████████████████   98.70 % 
+Unknown OS               9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 55 mins (47.15%)
+⏱ AI Coding Time: 6 hrs 36 mins (53.7%)
 
-✍️ 0 lines written by AI, 344 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 221 lines written by hand (0.0% AI-written)
 
 🔤 1,022,689 Input Tokens, 62,353 Output Tokens
 
