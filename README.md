@@ -9,7 +9,7 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C424%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-231%20hrs%2012%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-231%20hrs%2022%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -42,36 +42,36 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    8 hrs 36 mins       ██████████████████░░░░░░░   70.00 % 
-Lean4                    1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
-YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
-Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
-make                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+Other                    3 hrs 24 mins       ████████████░░░░░░░░░░░░░   49.49 % 
+Lean4                    1 hr 21 mins        █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
+YAML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
+Text                     33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+make                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
 
 🔥 Editors: 
-Lapiz                    8 hrs 27 mins       █████████████████░░░░░░░░   68.67 % 
-Neovim                   2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
-Zed                      1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Lapiz                    3 hrs 14 mins       ████████████░░░░░░░░░░░░░   47.12 % 
+Neovim                   2 hrs 19 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
+Zed                      1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   18.78 % 
+Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🐱‍💻 Projects: 
-resolver                 7 hrs 55 mins       ████████████████░░░░░░░░░   64.33 % 
-AoC                      1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
-Functor                  1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-Unknown Project          54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-nix                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+resolver                 3 hrs 5 mins        ███████████░░░░░░░░░░░░░░   44.80 % 
+AoC                      1 hr 23 mins        █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
+Functor                  1 hr 14 mins        █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
+Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+nix                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 
 💻 Operating System: 
-Mac                      12 hrs 8 mins       █████████████████████████   98.70 % 
-Unknown OS               9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
+Mac                      6 hrs 44 mins       ████████████████████████░   97.68 % 
+Unknown OS               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 36 mins (53.7%)
+⏱ AI Coding Time: 3 hrs 51 mins (55.96%)
 
-✍️ 0 lines written by AI, 221 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 69 lines written by hand (0.0% AI-written)
 
 🔤 1,022,689 Input Tokens, 62,353 Output Tokens
 
