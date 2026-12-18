@@ -42,36 +42,36 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    3 hrs 24 mins       ████████████░░░░░░░░░░░░░   49.49 % 
-Lean4                    1 hr 21 mins        █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
-YAML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
-Text                     33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-make                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
+YAML                     39 mins             ██████░░░░░░░░░░░░░░░░░░░   23.39 % 
+Text                     32 mins             █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
+Other                    27 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
+Lean4                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+make                     18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
 
 🔥 Editors: 
-Lapiz                    3 hrs 14 mins       ████████████░░░░░░░░░░░░░   47.12 % 
-Neovim                   2 hrs 19 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
-Zed                      1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   18.78 % 
-Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Neovim                   1 hr 18 mins        ████████████░░░░░░░░░░░░░   46.98 % 
+Zed                      1 hr 17 mins        ████████████░░░░░░░░░░░░░   46.50 % 
+Lapiz                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 🐱‍💻 Projects: 
-resolver                 3 hrs 5 mins        ███████████░░░░░░░░░░░░░░   44.80 % 
-AoC                      1 hr 23 mins        █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
-Functor                  1 hr 14 mins        █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
-Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-nix                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+Functor                  1 hr 14 mins        ███████████░░░░░░░░░░░░░░   44.88 % 
+Unknown Project          42 mins             ██████░░░░░░░░░░░░░░░░░░░   25.24 % 
+AoC                      22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
+nix                      11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+knights-cat-1-bot        9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 
 💻 Operating System: 
-Mac                      6 hrs 44 mins       ████████████████████████░   97.68 % 
-Unknown OS               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+Mac                      2 hrs 37 mins       ████████████████████████░   94.27 % 
+Unknown OS               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 51 mins (55.96%)
+⏱ AI Coding Time: 1 hr 51 mins (66.83%)
 
-✍️ 0 lines written by AI, 69 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 40 lines written by hand (0.0% AI-written)
 
 🔤 1,022,689 Input Tokens, 62,353 Output Tokens
 
