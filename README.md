@@ -13,14 +13,14 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.20%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.21%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
 🌞 Morning                1058 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-🌆 Daytime                2651 commits        █████████░░░░░░░░░░░░░░░░   37.41 % 
-🌃 Evening                2861 commits        ██████████░░░░░░░░░░░░░░░   40.38 % 
+🌆 Daytime                2652 commits        █████████░░░░░░░░░░░░░░░░   37.42 % 
+🌃 Evening                2862 commits        ██████████░░░░░░░░░░░░░░░   40.38 % 
 🌙 Night                  516 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
 ```
 📅 **I'm Most Productive on Sunday** 
@@ -30,9 +30,9 @@ Monday                   1112 commits        ████░░░░░░░�
 Tuesday                  1034 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
 Wednesday                942 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
 Thursday                 1107 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-Friday                   667 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-Saturday                 955 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
-Sunday                   1269 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
+Friday                   668 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
+Saturday                 956 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Sunday                   1269 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
 ```
 
 
@@ -42,36 +42,36 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-YAML                     39 mins             ██████░░░░░░░░░░░░░░░░░░░   23.39 % 
-Text                     32 mins             █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
-Other                    27 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
-Lean4                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
-make                     18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
+YAML                     39 mins             ██████░░░░░░░░░░░░░░░░░░░   23.34 % 
+Text                     32 mins             █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+Other                    27 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
+Lean4                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
+make                     18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
 
 🔥 Editors: 
-Neovim                   1 hr 18 mins        ████████████░░░░░░░░░░░░░   46.98 % 
-Zed                      1 hr 17 mins        ████████████░░░░░░░░░░░░░   46.50 % 
-Lapiz                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Neovim                   1 hr 18 mins        ████████████░░░░░░░░░░░░░   47.08 % 
+Zed                      1 hr 17 mins        ████████████░░░░░░░░░░░░░   46.41 % 
+Lapiz                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
 
 🐱‍💻 Projects: 
-Functor                  1 hr 14 mins        ███████████░░░░░░░░░░░░░░   44.88 % 
-Unknown Project          42 mins             ██████░░░░░░░░░░░░░░░░░░░   25.24 % 
-AoC                      22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-nix                      11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
-knights-cat-1-bot        9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Functor                  1 hr 14 mins        ███████████░░░░░░░░░░░░░░   44.80 % 
+Unknown Project          42 mins             ██████░░░░░░░░░░░░░░░░░░░   25.20 % 
+AoC                      22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+nix                      12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+knights-cat-1-bot        9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
 
 💻 Operating System: 
-Mac                      2 hrs 37 mins       ████████████████████████░   94.27 % 
-Unknown OS               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Mac                      2 hrs 37 mins       ████████████████████████░   94.28 % 
+Unknown OS               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 51 mins (66.83%)
+⏱ AI Coding Time: 1 hr 51 mins (66.71%)
 
-✍️ 0 lines written by AI, 40 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 41 lines written by hand (0.0% AI-written)
 
 🔤 1,022,689 Input Tokens, 62,353 Output Tokens
 
@@ -92,11 +92,11 @@ Opus                     0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   70 repos            █████████░░░░░░░░░░░░░░░░   37.63 % 
-Rust                     21 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
-HTML                     16 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
-JavaScript               10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
-Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+Python                   71 repos            █████████░░░░░░░░░░░░░░░░   37.97 % 
+Rust                     21 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
+HTML                     16 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
+JavaScript               10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 ```
 
 
