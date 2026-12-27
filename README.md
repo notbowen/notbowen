@@ -7,9 +7,9 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C425%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C428%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-232%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-238%20hrs%2044%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -42,40 +42,40 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    4 hrs 24 mins       █████████████░░░░░░░░░░░░   51.59 % 
-Lean4                    1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   22.08 % 
-Markdown                 34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
-Rust                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-Makefile                 22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
+Other                    5 hrs 19 mins       ██████████████░░░░░░░░░░░   54.83 % 
+Lean4                    1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
+Markdown                 35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+TOML                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
+Rust                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
 
 🔥 Editors: 
-Neovim                   4 hrs 48 mins       ██████████████░░░░░░░░░░░   54.65 % 
-Claude Code              2 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   23.67 % 
-Antigravity              1 hr 54 mins        █████░░░░░░░░░░░░░░░░░░░░   21.67 % 
+Neovim                   5 hrs 50 mins       ████████████████░░░░░░░░░   63.59 % 
+Claude Code              2 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   23.45 % 
+Antigravity              1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
 
 🐱‍💻 Projects: 
-math-in-lean             3 hrs 44 mins       ███████████░░░░░░░░░░░░░░   42.45 % 
-harper                   1 hr 58 mins        ██████░░░░░░░░░░░░░░░░░░░   22.48 % 
-nix                      1 hr 36 mins        █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
-Unknown Project          38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-harper-rewrite.md        33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+math-in-lean             3 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   40.68 % 
+harper                   3 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   35.15 % 
+harper-rewrite.md        47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
+Unknown Project          39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+nix                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
 
 💻 Operating System: 
-Mac                      8 hrs 47 mins       █████████████████████████   100.00 % 
+Mac                      9 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 49 mins (88.96%)
+⏱ AI Coding Time: 8 hrs 11 mins (89.29%)
 
-✍️ 1,743 lines written by AI, 148 lines written by hand (92.17% AI-written)
+✍️ 1,743 lines written by AI, 146 lines written by hand (92.27% AI-written)
 
-🔤 1,567,613 Input Tokens, 305,164 Output Tokens
+🔤 1,697,671 Input Tokens, 326,206 Output Tokens
 
-💵 $17.40 Estimated AI Cost This Week
+💵 $16.97 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 67 AI Prompts
+🧠 52 AI Sessions, 68 AI Prompts
 
 Opus                     1,743 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -83,10 +83,10 @@ Neovim                   0 lines             ░░░░░░░░░░░�
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.17% of written lines came from AI
-📝 Concise Prompter — average 234 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 7.97% of changed lines were hand-edited
+🤖 AI-Driven — 92.27% of written lines came from AI
+📝 Concise Prompter — average 290 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 7.88% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
