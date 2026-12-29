@@ -13,26 +13,26 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.63%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.66%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1256 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-🌆 Daytime                2967 commits        ██████████░░░░░░░░░░░░░░░   38.65 % 
-🌃 Evening                2919 commits        ██████████░░░░░░░░░░░░░░░   38.03 % 
-🌙 Night                  534 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+🌞 Morning                1261 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
+🌆 Daytime                2972 commits        ██████████░░░░░░░░░░░░░░░   38.67 % 
+🌃 Evening                2919 commits        █████████░░░░░░░░░░░░░░░░   37.98 % 
+🌙 Night                  534 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1127 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
-Tuesday                  1034 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Wednesday                1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
-Thursday                 1240 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-Friday                   681 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
-Saturday                 1032 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-Sunday                   1269 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
+Monday                   1127 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.66 % 
+Tuesday                  1044 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
+Wednesday                1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
+Thursday                 1240 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+Friday                   681 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
+Saturday                 1032 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Sunday                   1269 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
 ```
 
 
@@ -92,9 +92,9 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   72 repos            █████████░░░░░░░░░░░░░░░░   37.50 % 
+Python                   71 repos            █████████░░░░░░░░░░░░░░░░   36.98 % 
 Rust                     23 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
-JavaScript               10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+TypeScript               17 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
 Go                       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
 ```
