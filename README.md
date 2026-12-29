@@ -7,32 +7,32 @@ Occasionally, you might catch me attempting (and failing) at **web** & **pwn** C
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C428%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C429%20hrs%2020%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-238%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%2012%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.59%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-13.63%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1255 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
-🌆 Daytime                2955 commits        ██████████░░░░░░░░░░░░░░░   38.56 % 
-🌃 Evening                2919 commits        ██████████░░░░░░░░░░░░░░░   38.09 % 
-🌙 Night                  534 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
+🌞 Morning                1256 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+🌆 Daytime                2967 commits        ██████████░░░░░░░░░░░░░░░   38.65 % 
+🌃 Evening                2919 commits        ██████████░░░░░░░░░░░░░░░   38.03 % 
+🌙 Night                  534 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1114 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.54 % 
-Tuesday                  1034 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-Wednesday                1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
-Thursday                 1240 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
-Friday                   681 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
-Saturday                 1032 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Sunday                   1269 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
+Monday                   1127 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
+Tuesday                  1034 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Wednesday                1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
+Thursday                 1240 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
+Friday                   681 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Saturday                 1032 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
+Sunday                   1269 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
 ```
 
 
@@ -42,11 +42,11 @@ Sunday                   1269 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Other                    5 hrs 19 mins       ██████████████░░░░░░░░░░░   54.83 % 
-Lean4                    1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-Markdown                 35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
-TOML                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-Rust                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
+Other                    4 hrs 46 mins       █████████████░░░░░░░░░░░░   52.09 % 
+Lean4                    1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
+Markdown                 35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+TOML                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+Rust                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
 
 🔥 Editors: 
 Neovim                   5 hrs 50 mins       ████████████████░░░░░░░░░   63.59 % 
@@ -54,11 +54,11 @@ Claude Code              2 hrs 9 mins        ██████░░░░░�
 Antigravity              1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
 
 🐱‍💻 Projects: 
-math-in-lean             3 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   40.68 % 
+math-in-lean             3 hrs 44 mins       ██████████░░░░░░░░░░░░░░░   40.69 % 
 harper                   3 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   35.15 % 
 harper-rewrite.md        47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
-Unknown Project          39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
-nix                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+Unknown Project          39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+nix                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
 
 💻 Operating System: 
 Mac                      9 hrs 10 mins       █████████████████████████   100.00 % 
@@ -73,7 +73,7 @@ Mac                      9 hrs 10 mins       ███████████�
 
 🔤 1,697,671 Input Tokens, 326,206 Output Tokens
 
-💵 $16.97 Estimated AI Cost This Week
+💵 $18.31 Estimated AI Cost This Week
 
 🧠 52 AI Sessions, 68 AI Prompts
 
@@ -92,11 +92,11 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   72 repos            █████████░░░░░░░░░░░░░░░░   37.89 % 
-Rust                     23 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
-HTML                     16 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
-JavaScript               10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+Python                   72 repos            █████████░░░░░░░░░░░░░░░░   37.50 % 
+Rust                     23 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
+JavaScript               10 repos            █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+Go                       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+Verilog                  2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
 ```
 
 
